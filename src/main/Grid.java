@@ -18,7 +18,7 @@ public class Grid extends JPanel implements KeyListener {
 	int cols;
 	Window win;
 	int cellSize = 30; 
-	static int[][] grid;
+	int[][] grid;
 	boolean gameOver;
 	int score;
 	int increase;
@@ -175,7 +175,7 @@ public class Grid extends JPanel implements KeyListener {
 		}
 	}
 	
-	static void drawBlock(Block b) {
+	void drawBlock(Block b) {
 		GridCell[] tiles = b.cells[b.rotationState]; 
 		for (int i = 0; i< tiles.length; i++) {
 			int row = tiles[i].row + b.row_offset;
